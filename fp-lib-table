@@ -1,0 +1,6 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "nrf24l01")(type "KiCad")(uri "${KIPRJMOD}/lib/nrf24l01/nrf24l01.pretty")(options "")(descr ""))
+  (lib (name "esp32s3-supermini")(type "KiCad")(uri "${KIPRJMOD}/lib/esp32s3-supermini/esp32s3-supermini.pretty")(options "")(descr ""))
+  (lib (name "bme280")(type "KiCad")(uri "${KIPRJMOD}/lib/bme280/bme280.pretty")(options "")(descr ""))
+)
